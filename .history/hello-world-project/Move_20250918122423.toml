@@ -1,0 +1,15 @@
+[package]
+name = "send-message"
+version = "1.0.0"
+authors = []
+
+[addresses]
+SendMessage = "0x06c234bd8b269b99efbc5fe831232ad2535d862c99c5be69c9710ff7f07ab47c"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
